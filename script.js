@@ -20,7 +20,7 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-document.querySelectorAll('.card').forEach(card => {
+document.querySelectorAll('.card, .skill-category, .achievement-card, .stat-item').forEach(card => {
     card.style.opacity = "0";
     card.style.transform = "translateY(40px)";
     card.style.transition = "all 0.6s ease-out";
@@ -85,4 +85,94 @@ animate();
 window.addEventListener('resize', () => {
     init();
     handleParticles();
+});
+
+document.addEventListener("mousemove", (e) => {
+    document.documentElement.style.setProperty(
+        "--mouse-x",
+        `${e.clientX}px`
+    );
+
+    document.documentElement.style.setProperty(
+        "--mouse-y",
+        `${e.clientY}px`
+    );
+});
+
+/* =========================================
+   ELEGANT BLUE CUSTOM CURSOR
+   ========================================= */
+
+const cursorDot = document.querySelector(".cursor-dot");
+const cursorRing = document.querySelector(".cursor-ring");
+
+let mouseX = 0;
+let mouseY = 0;
+
+let ringX = 0;
+let ringY = 0;
+
+
+/* Track mouse */
+document.addEventListener("mousemove", (e) => {
+
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+
+    /* Small dot follows immediately */
+    cursorDot.style.left = `${mouseX}px`;
+    cursorDot.style.top = `${mouseY}px`;
+
+});
+
+
+/* Smooth outer ring animation */
+function animateCursor() {
+
+    ringX += (mouseX - ringX) * 0.15;
+    ringY += (mouseY - ringY) * 0.15;
+
+    cursorRing.style.left = `${ringX}px`;
+    cursorRing.style.top = `${ringY}px`;
+
+    requestAnimationFrame(animateCursor);
+}
+
+animateCursor();
+
+
+/* Interactive elements */
+const interactiveElements = document.querySelectorAll(
+    "a, button, input, textarea, select, .project-card, .skill-card"
+);
+
+
+interactiveElements.forEach((element) => {
+
+    element.addEventListener("mouseenter", () => {
+        document.body.classList.add("cursor-hover");
+    });
+
+    element.addEventListener("mouseleave", () => {
+        document.body.classList.remove("cursor-hover");
+    });
+
+});
+
+
+/* Text hover */
+const textElements = document.querySelectorAll(
+    "h1, h2, h3, p"
+);
+
+textElements.forEach((element) => {
+
+    element.addEventListener("mouseenter", () => {
+        document.body.classList.add("cursor-text");
+    });
+
+    element.addEventListener("mouseleave", () => {
+        document.body.classList.remove("cursor-text");
+    });
+
 });

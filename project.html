@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Yuvaraj D</title>
+    <meta name="description" content="Projects built by Yuvaraj D — IoT automation, campus transit tools, and platform-learning work.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <canvas id="hero-canvas"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="circle-container">
+                    <img src="images/mee.png" id="profile-pic" alt="Yuvaraj D" onerror="this.style.display='none'">
+                </div>
+                <h1 class="nav-title">Yuvaraj D</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home" data-nav="index.html">Home</a></li>
+                <li><a href="about.html" data-nav="about.html">About</a></li>
+                <li><a href="skill.html" data-nav="skill.html">Skills</a></li>
+                <li><a href="project.html" data-nav="project.html">Projects</a></li>
+                <li><a href="achievement.html" data-nav="achievement.html">Achievements</a></li>
+                <li><a href="#contact" data-nav="contact" class="btn-contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="projects-page">
+        <header class="projects-header">
+            <span class="eyebrow" style="justify-content:center; display:flex;">Projects</span>
+            <h1>Things I've Built</h1>
+            <p class="projects-intro">
+                A mix of hardware-adjacent automation, campus-focused web tools, and
+                platform-learning work — each one built to solve a real, specific problem
+                rather than just to fill a portfolio slot.
+            </p>
+        </header>
+
+        <!-- Filter tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by type">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="iot">IoT &amp; Hardware</button>
+            <button class="filter-btn" data-filter="web">Web &amp; Campus Tools</button>
+            <button class="filter-btn" data-filter="learning">Platform Learning</button>
+        </div>
+
+        <section class="projects-list" id="projectsList">
+
+            <!-- PROJECT 1 -->
+            <article class="project-card" data-category="iot" id="smart-irrigation-system">
+                <div class="project-card-main">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-seedling"></i></div>
+                        <span class="status-tag live">Built</span>
+                    </div>
+                    <h2>Smart Irrigation System</h2>
+                    <p class="project-desc">
+                        A sensor-driven irrigation controller built to take watering decisions
+                        out of guesswork. Soil moisture and environmental sensors feed
+                        real-time data into a control loop that automatically switches
+                        irrigation on and off, aiming to cut water waste for small-scale
+                        agricultural setups without needing anyone to monitor it by hand.
+                    </p>
+
+                    <div class="highlights">
+                        <h4>Highlights</h4>
+                        <ul>
+                            <li>Real-time soil moisture and environmental sensor readings drive automated on/off cycles.</li>
+                            <li>Designed to reduce manual monitoring and unnecessary water usage.</li>
+                            <li>Hands-on work across the hardware-to-logic pipeline — sensors, control code, and automation rules.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>IoT</span><span>Sensors</span><span>Automation</span><span>C / Embedded Logic</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="btn-secondary small"><i class="fab fa-github"></i> View Code</a>
+                    <a href="#" class="btn-primary small"><i class="fas fa-arrow-up-right-from-square"></i> Live Demo</a>
+                </div>
+            </article>
+
+            <!-- PROJECT 2 -->
+            <article class="project-card" data-category="web" id="bus-nav">
+                <div class="project-card-main">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-bus"></i></div>
+                        <span class="status-tag live">Built</span>
+                    </div>
+                    <h2>Bus Nav</h2>
+                    <p class="project-desc">
+                        A campus and public-transit companion built to replace static,
+                        unreliable printed timetables. Bus Nav shifts commuters from
+                        guessing when a bus might show up to a live, automated tracking
+                        experience — built with a safety-first mindset for students and
+                        daily riders who depend on predictable transit.
+                    </p>
+
+                    <div class="highlights">
+                        <h4>Highlights</h4>
+                        <ul>
+                            <li>Replaces static timetable lookups with live, automated tracking.</li>
+                            <li>Prioritizes a safety-first UX for daily student and public commuters.</li>
+                            <li>Built end-to-end with JavaScript, focused on real-time responsiveness.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>JavaScript</span><span>Real-time Data</span><span>UX Design</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="btn-secondary small"><i class="fab fa-github"></i> View Code</a>
+                    <a href="#" class="btn-primary small"><i class="fas fa-arrow-up-right-from-square"></i> Live Demo</a>
+                </div>
+            </article>
+
+            <!-- PROJECT 3 -->
+            <article class="project-card" data-category="learning">
+                <div class="project-card-main">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fab fa-salesforce"></i></div>
+                        <span class="status-tag progress">In Progress</span>
+                    </div>
+                    <h2>Salesforce Trailhead — 100 Days</h2>
+                    <p class="project-desc">
+                        A self-paced, 100-day commitment to Salesforce's Trailhead learning
+                        platform — building hands-on fluency in CRM logic, Apex fundamentals,
+                        and low-code platform development, one module at a time.
+                    </p>
+
+                    <div class="highlights">
+                        <h4>Highlights</h4>
+                        <ul>
+                            <li>Working through structured modules covering CRM concepts and platform basics.</li>
+                            <li>Building early fluency in Apex and low-code development patterns.</li>
+                            <li>Tracked publicly on my Trailblazer profile.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-tags">
+                        <span>Salesforce</span><span>CRM</span><span>Apex Basics</span>
+                    </div>
+                </div>
+                <div class="project-links">
+                    <a href="https://www.salesforce.com/trailblazer/profile" class="btn-primary small" target="_blank" rel="noopener"><i class="fab fa-salesforce"></i> View Trailhead</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="projects-cta">
+            <h2>Have something worth building?</h2>
+            <p>I'm always up for a project that solves a real problem.</p>
+            <a href="index.html#contact" class="btn-primary">Get in Touch</a>
+        </section>
+
+        <footer class="about-footer">
+            <p>Learning Day-by-Day • © 2026</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="project.js"></script>
+    <script src="nav.js"></script>
+</body>
+</html>

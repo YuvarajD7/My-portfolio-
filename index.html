@@ -4,88 +4,233 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuvaraj D | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Yuvaraj D | Web Developer</title>
+    <meta name="description" content="Yuvaraj D — Full-Stack Web Developer specializing in JavaScript, Java and front-end engineering.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
     <canvas id="hero-canvas"></canvas>
+
     <nav id="navbar">
         <div class="nav-container">
             <div class="nav-left">
-                
                 <div class="circle-container">
-                    <img src="images/mee.png" id="profile-pic" alt="Yuvaraj">
-
+                 <img src="images/mee.png" id="profile-pic" alt="Yuvaraj D" onerror="this.style.display='none'">
                 </div>
-
-                <h1 class="nav-title">My Web Page</h1>
+                <h1 class="nav-title">Yuvaraj D</h1>
             </div>
 
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="btn-contact">Contact</a></li>
+                <li><a href="index.html" data-nav="index.html">Home</a></li>
+                <li><a href="about.html" data-nav="about.html">About</a></li>
+                <li><a href="skill.html" data-nav="skill.html">Skills</a></li>
+                <li><a href="project.html" data-nav="project.html">Projects</a></li>
+                <li><a href="achievement.html" data-nav="achievement.html">Achievements</a></li>
+                <li><a href="#contact" data-nav="contact" class="btn-contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <main>
+        <!-- HERO -->
         <section id="home" class="hero">
             <div class="hero-content">
-                <p class="intro-text">Hi, I'm <span>Yuvaraj D</span></p>
-                <h1>Full-Stack <br>Web Developer</h1>
-                <p class="hero-subtitle">Specializing in <strong>JavaScript</strong>, <strong>Python</strong>, and
-                    <strong>Cloud Solutions</strong>.
+                <p class="intro-text">Hi, I'm <span>Yuvaraj D</span> — welcome to my corner of the web</p>
+                <h1>Full-Stack <span class="grad">Web Developer</span></h1>
+                <p class="hero-subtitle">
+                   I build <strong>functional, user-centric</strong> software solutions 
+                   — from IoT-based <strong>smart irrigation systems</strong> to
+                    <strong>BusNav applications</strong> that help college students and government bus 
+                    commuters with navigation and transit information — using JavaScript, Java.
                 </p>
                 <div class="hero-btns">
-                    <a href="#projects" class="btn-primary">Explore Projects</a>
+                    <a href="project.html" class="btn-primary">Explore Projects</a>
                     <a href="about.html" class="btn-secondary">About Me</a>
+                </div>
+            </div>
+            <a href="#skills" class="scroll-cue" aria-label="Scroll to skills">
+                <span>SCROLL</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <div class="section-header">
+                <span class="eyebrow">Skills</span>
+                <h2>What I work with</h2>
+                <p>A snapshot of the languages, tools, and platforms I use to take a project from idea to shipped.
+                    <a href="skill.html" class="learn-more" style="margin-left:6px; display:inline-flex;">See the full breakdown <i class="fas fa-arrow-right"></i></a>
+                </p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="tag-container">
+                        <span class="tag">Java</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-layer-group"></i> Front-End</h3>
+                    <div class="tag-container">
+                        <span class="tag">Responsive Design</span>
+                        <span class="tag">DOM / Canvas API</span>
+                        <span class="tag">CSS Animations</span>
+                        <span class="tag">UI Prototyping</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Platforms</h3>
+                    <div class="tag-container">
+                        <span class="tag">Salesforce</span>
+                        <span class="tag">ServiceNow</span>
+                        <span class="tag">Trailhead</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-toolbox"></i> Tools &amp; Practices</h3>
+                    <div class="tag-container">
+                        <span class="tag">Git &amp; GitHub</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Debugging</span>
+                        <span class="tag">MySQL</span>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- PROJECTS -->
         <section id="projects" class="experience">
             <div class="section-header">
+                <span class="eyebrow">Projects</span>
                 <h2>Featured Work</h2>
+                <p>A mix of hardware-adjacent, campus-focused, and platform-learning projects.
+                    <a href="project.html" class="learn-more" style="margin-left:6px; display:inline-flex;">See full write-ups <i class="fas fa-arrow-right"></i></a>
+                </p>
             </div>
             <div class="grid">
+
                 <div class="card">
-                    <i class="fas fa-university card-icon"></i>
-                    <h3>Smart College Notice Board :</h3>
-                    <p>Digital campus communication system built to automate announcements.</p>
-                    <a href="#" class="learn-more">VIEW PROJECT <i class="fas fa-arrow-right"></i></a>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fas fa-seedling"></i></div>
+                        <span class="card-status live">Built</span>
+                    </div>
+                    <h3>Smart Irrigation System</h3>
+                    <p class="desc">
+                        A sensor-driven irrigation controller that reads real-time soil and
+                        moisture data to automate watering cycles — cutting manual guesswork
+                        and reducing water waste for small-scale agriculture.
+                    </p>
+                    <div class="card-tags">
+                        <span>IoT</span><span>Sensors</span><span>Automation</span>
+                    </div>
+                    <a href="project.html#smart-irrigation-system" class="learn-more">VIEW PROJECT <i class="fas fa-arrow-right"></i></a>
                 </div>
+
                 <div class="card">
-                    <i class="fas fa-seedling card-icon"></i>
-                    <h3>Smart irigation System :</h3>
-                    <p>Real-time monitoring and automated control system for eff    icient water management and improved agricultural productivity.</p>
-                    <a href="#" class="learn-more">VIEW PROJECT <i class="fas fa-arrow-right"></i></a>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fas fa-bus"></i></div>
+                        <span class="card-status live">Built</span>
+                    </div>
+                    <h3>Bus Nav</h3>
+                    <p class="desc">
+                        A campus and public-transit companion that replaces static,
+                        unreliable timetables with live, automated tracking — built around
+                        a safety-first experience for daily commuters.
+                    </p>
+                    <div class="card-tags">
+                        <span>JavaScript</span><span>Real-time Data</span><span>UX</span>
+                    </div>
+                    <a href="project.html#bus-nav" class="learn-more">VIEW PROJECT <i class="fas fa-arrow-right"></i></a>
                 </div>
+
                 <div class="card">
-                    <i class="fab fa-salesforce card-icon"></i>
-                    <h3>Salesforce Mastery :</h3>
-                    <p>Actively conquering the 100 Days of Trailhead Challenge.</p>
-                    <a href="https://www.salesforce.com/trailblazer/profile" class="learn-more">VIEW TRAILHEAD <i class="fas fa-arrow-right"></i></a>
+                    <div class="card-top">
+                        <div class="card-icon"><i class="fab fa-salesforce"></i></div>
+                        <span class="card-status progress">In Progress</span>
+                    </div>
+                    <h3>Salesforce Trailhead — 100 Days</h3>
+                    <p class="desc">
+                        Working through Salesforce's 100 Days of Trailhead challenge,
+                        building hands-on fluency in CRM logic, Apex fundamentals, and
+                        low-code platform development.
+                    </p>
+                    <div class="card-tags">
+                        <span>Salesforce</span><span>CRM</span><span>Apex Basics</span>
+                    </div>
+                    <a href="https://www.salesforce.com/trailblazer/profile" class="learn-more" target="_blank" rel="noopener">VIEW TRAILHEAD <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+        <section id="achievements">
+            <div class="section-header">
+                <span class="eyebrow">Achievements</span>
+                <h2>Milestones &amp; Recognition</h2>
+                <p>Certifications, challenges, and wins along the way.
+                    <a href="achievement.html" class="learn-more" style="margin-left:6px; display:inline-flex;">View certificates <i class="fas fa-arrow-right"></i></a>
+                </p>
+            </div>
+
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fab fa-salesforce"></i></div>
+                    <div class="achievement-body">
+                        <h4>100 Days of Trailhead — Participant</h4>
+                        <p>Committed to a 100-day self-paced learning sprint across Salesforce's Trailhead platform, covering CRM fundamentals and platform development.</p>
+                        <span class="meta">SALESFORCE · ONGOING</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card placeholder">
+                    <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="achievement-body">
+                        <h4>My certification</h4>
+                        <p>Here My certificates and Certifications, completed in my Career</p>
+                        <span class="meta">Achievements</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card placeholder">
+                    <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="achievement-body">
+                        <h4>Competition or Honor</h4>
+                        <p>full Achievements page and My certificates.</p>
+                        <span class="meta">EVENT · YEAR</span>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
     <footer id="contact">
+        <span class="eyebrow">Contact</span>
         <h2>Let's connect.</h2>
         <a href="mailto:dyuvaraj810@gmail.com" class="email">dyuvaraj810@gmail.com</a>
         <div class="socials">
-            <a href="https://www.linkedin.com/in/yuvaraj-d-510512298/"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/YuvarajD7"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/yuvaraj-d-510512298/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/YuvarajD7" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
         </div>
         <p class="copyright">© 2026 Yuvaraj D. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
+    <script src="nav.js"></script>
 </body>
 
 </html>

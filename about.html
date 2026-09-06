@@ -4,34 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Yuvaraj D</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="about.css">
 </head>
 <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
     <canvas id="hero-canvas"></canvas>
 
     <nav id="navbar">
         <div class="nav-container">
-            <a href="index.html" class="home-link">
-                <i class="fas fa-arrow-left"></i> Back to Home
-            </a>
+            <div class="nav-left">
+                <div class="circle-container">
+                    <img src="images/mee.png" id="profile-pic" alt="Yuvaraj D" onerror="this.style.display='none'">
+                </div>
+                <h1 class="nav-title">Yuvaraj D</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home" data-nav="index.html">Home</a></li>
+                <li><a href="about.html" data-nav="about.html">About</a></li>
+                <li><a href="skill.html" data-nav="skill.html">Skills</a></li>
+                <li><a href="project.html" data-nav="project.html">Projects</a></li>
+                <li><a href="achievement.html" data-nav="achievement.html">Achievements</a></li>
+                <li><a href="#contact" data-nav="contact" class="btn-contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
     <main class="about-container">
         <header class="about-header">
             <div class="header-content">
+                <span class="eyebrow" style="justify-content:center; display:flex;">About me</span>
                 <h1 class="animate-name">YUVARAJ D</h1>
-                <p class="role">Software Developer & Student</p>
+                <p class="role">Software Developer &amp; Student</p>
             </div>
         </header>
 
         <section class="profile-card">
             <div class="intro-box">
                 <p class="intro-text">
-                    I am a passionate <strong>Computer Science student</strong> dedicated to building functional, user-centric software. 
-                    Currently, I am honing my skills in <strong>JavaScript</strong> and exploring the intersection of technology and creative design.
+                    I'm a <strong>Computer Science student</strong> and aspiring
+                    <strong>Full-Stack Web Developer</strong>, focused on building functional,
+                    user-centric software. I'm currently sharpening my skills in
+                    <strong>JavaScript</strong> and <strong>Java</strong>, while exploring how
+                    thoughtful front-end design and interactive mechanics come together to
+                    create memorable digital experiences.
                 </p>
             </div>
 
@@ -39,26 +59,41 @@
                 <div class="glass-section">
                     <h3><i class="fas fa-code-branch"></i> Key Projects</h3>
                     <ul>
-                        <li><strong>Smart Irrigation System :</strong> IoT-based automated irrigation using sensors and real-time monitoring.</li>
-                        <li><strong>Smart College :</strong> Android digital campus system.</li>
-                        <li><strong>Salesforce :</strong> 100 Days of Trailhead Mastery.</li>
+                        <li><strong>Smart Irrigation System:</strong> IoT-based automated irrigation using live sensor data to reduce water waste.</li>
+                        <li><strong>Bus Nav:</strong> Replaces static campus transit timetables with a live, automated, safety-first tracking experience.</li>
+                        <li><strong>Salesforce Trailhead:</strong> Working through the 100 Days of Trailhead challenge to build CRM and platform-dev fluency.</li>
                     </ul>
+                    <a href="project.html" class="learn-more" style="margin-top:1rem;">Full project write-ups <i class="fas fa-arrow-right"></i></a>
                 </div>
 
                 <div class="glass-section">
                     <h3><i class="fas fa-layer-group"></i> Technical Stack</h3>
                     <div class="tag-container">
-                        <span class="tag">Python</span>
+                        <span class="tag">Java</span>
                         <span class="tag">JavaScript</span>
+                        <span class="tag">HTML / CSS</span>
                         <span class="tag">Salesforce</span>
+                        <span class="tag">ServiceNow</span>
+                        <span class="tag">Git &amp; GitHub</span>
                     </div>
+                    <a href="skill.html" class="learn-more" style="margin-top:1rem;">Full skills breakdown <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="glass-section">
+                    <h3><i class="fas fa-trophy"></i> Achievements</h3>
+                    <ul>
+                        <li><strong>100 Days of Trailhead:</strong> Committed participant in Salesforce's flagship learning challenge.</li>
+                        <li><strong>Ist price in PPT:</strong> Topics are Automation of cars &amp; Data stored in DNA.</li>
+                    </ul>
                 </div>
             </div>
 
             <div class="glass-section bio-section">
-                <h3><i class="fas fa-heart"></i> Interests & Inspiration</h3>
-                <p>Beyond the terminal, I am deeply passionate about <strong>Video & Photo Editing</strong> and <strong>Gaming</strong>. 
-                I explore how cinematic aesthetics and interactive mechanics translate into unique digital experiences.</p>
+                <h3><i class="fas fa-heart"></i> Interests &amp; Inspiration</h3>
+                <p>Beyond the terminal, I'm deeply into <strong>front-end web design</strong>,
+                <strong>video &amp; photo editing</strong>, and <strong>gaming</strong>. I like
+                exploring how cinematic aesthetics and interactive mechanics translate into
+                unique digital experiences.</p>
             </div>
 
             <footer class="about-footer">
@@ -67,6 +102,8 @@
         </section>
     </main>
 
+    <script src="script.js"></script>
     <script src="about.js"></script>
+    <script src="nav.js"></script>
 </body>
 </html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | Yuvaraj D</title>
+    <meta name="description" content="Certifications, challenges, and milestones earned by Yuvaraj D.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="achievement.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <canvas id="hero-canvas"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="circle-container">
+                    <img src="images/mee.png" id="profile-pic" alt="Yuvaraj D" onerror="this.style.display='none'">
+                </div>
+                <h1 class="nav-title">Yuvaraj D</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-nav="index.html">Home</a></li>
+                <li><a href="about.html" data-nav="about.html">About</a></li>
+                <li><a href="skill.html" data-nav="skill.html">Skills</a></li>
+                <li><a href="project.html" data-nav="project.html">Projects</a></li>
+                <li><a href="achievement.html" data-nav="achievement.html">Achievements</a></li>
+                <li><a href="#contact" data-nav="contact" class="btn-contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="achievements-page">
+        <header class="achievements-header">
+            <span class="eyebrow" style="justify-content:center; display:flex;">Ahievements</span>
+            <h1>Milestones &amp; Certificates</h1>
+            <p class="achievements-intro">
+                Certifications, challenges, and recognitions along the way. Tap
+                <strong>View Certificate</strong> on any card to open it full-size.
+            </p>
+        </header>
+
+        <!-- Filter tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter achievements by type">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="certification">Certifications</button>
+            <button class="filter-btn" data-filter="challenge">Challenges</button>
+            <button class="filter-btn" data-filter="award">Awards</button>
+        </div>
+
+        <section class="achievements-grid" id="achievementsGrid">
+
+            <!-- ACHIEVEMENT 1 — has an example certificate reference -->
+            <div class="achievement-card"
+                 data-category="challenge"
+                 data-title="100 Days of Trailhead"
+                 data-issuer="Salesforce"
+                 data-date="Ongoing · 2026"
+                 data-cert="certificates/trailhead-100days.png"
+                 data-cert-type="image"
+                 data-verify="https://www.salesforce.com/trailblazer/profile">
+                <div class="achievement-icon"><i class="fab fa-salesforce"></i></div>
+                <div class="achievement-body">
+                    <span class="cat-tag challenge">Challenge</span>
+                    <h3>100 Days of Trailhead</h3>
+                    <p>A 100-day self-paced learning sprint across Salesforce's Trailhead platform, covering CRM fundamentals and platform development.</p>
+                    <span class="meta">SALESFORCE · ONGOING</span>
+                    <div class="achievement-actions">
+                        <button class="btn-view-cert">
+                            <i class="fas fa-image"></i> View Certificate
+                        </button>
+                        <a href="https://www.salesforce.com/trailblazer/profile" target="_blank" rel="noopener" class="btn-verify">
+                            Verify <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ACHIEVEMENT 2 — placeholder, no certificate uploaded yet -->
+            <div class="achievement-card placeholder" data-category="certification">
+                <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+                <div class="achievement-body">
+                    <span class="cat-tag certification">Certification</span>
+                    <h3>Add a certification</h3>
+                    <p>E.g. an online course completion, coding bootcamp, or college-level certificate.</p>
+                    <span class="meta">ISSUER · YEAR</span>
+                    <div class="achievement-actions">
+                        <!-- 🔧 HOW TO ADD YOUR OWN CERTIFICATE:
+                             1. Drop your file into the /certificates folder (image or PDF).
+                             2. Duplicate this card, add data-title / data-issuer / data-date /
+                                data-cert="certificates/your-file.jpg" / data-cert-type="image" or "pdf".
+                             3. Replace <button class="btn-add-cert"> below with:
+                                <button class="btn-view-cert"><i class="fas fa-image"></i> View Certificate</button>
+                        -->
+                        <button class="btn-add-cert" disabled>
+                            <i class="fas fa-plus"></i> No certificate added yet
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ACHIEVEMENT 3 — placeholder -->
+            <div class="achievement-card placeholder" data-category="award">
+                <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+                <div class="achievement-body">
+                    <span class="cat-tag award">Award</span>
+                    <h3>Add a competition or honor</h3>
+                    <p>E.g. a hackathon placement, coding contest rank, or dean's list mention.</p>
+                    <span class="meta">EVENT · YEAR</span>
+                    <div class="achievement-actions">
+                        <button class="btn-add-cert" disabled>
+                            <i class="fas fa-plus"></i> No certificate added yet
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+           
+
+        </section>
+
+        <footer class="about-footer">
+            <p>Learning Day-by-Day • © 2026</p>
+        </footer>
+    </main>
+
+    <!-- CERTIFICATE LIGHTBOX -->
+    <div class="cert-modal" id="certModal" aria-hidden="true">
+        <div class="cert-modal-backdrop" data-close></div>
+        <div class="cert-modal-content" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+            <button class="cert-modal-close" data-close aria-label="Close certificate viewer">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <div class="cert-modal-header">
+                <h3 id="certModalTitle">Certificate title</h3>
+                <p id="certModalMeta">Issuer · Date</p>
+            </div>
+            <div class="cert-modal-body" id="certModalBody">
+                <!-- image or pdf embed injected here by achievement.js -->
+            </div>
+            <div class="cert-modal-footer">
+                <a id="certDownloadLink" href="#" download class="btn-secondary small">
+                    <i class="fas fa-download"></i> Download
+                </a>
+                <a id="certVerifyLink" href="#" target="_blank" rel="noopener" class="btn-primary small">
+                    Verify Online <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="achievement.js"></script>
+    <script src="nav.js"></script>
+</body>
+</html>
